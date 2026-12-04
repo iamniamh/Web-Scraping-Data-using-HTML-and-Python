@@ -1,5 +1,5 @@
 # Web Scraping Data using HTML and Python
-Used HTML and Python to extract a table of information from a webpage. 
+Used HTML and the BeautifulSoup4 library in Python to extract a table of information from a webpage. 
 
 Stored the data as a DataFrame and also as a CSV file.
 
